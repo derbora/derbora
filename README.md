@@ -6,5 +6,5 @@ I am an aspiring cybersecurity analyst building my foundation through the Google
 
 - 📫 How to reach me: deborahselorm4@gmail.com
 - 😄 Pronouns: She/Her
-- ⚡ Fun fact: I am interested in Data science too.
+- ⚡ Fun fact: I am interested in AI and Machine Learning too.
 
